@@ -1,0 +1,32 @@
+src/
+│
+├── Api/                        # Capa de Presentación
+│   ├── Controllers/
+│   │   └── ProductsController.cs
+│   ├── Program.cs
+│   └── appsettings.json
+│
+├── Application/                 # Casos de uso / lógica de aplicación
+│   ├── Interfaces/
+│   │   └── IProductRepository.cs
+│   ├── DTOs/
+│   │   └── ProductDto.cs
+│   ├── Features/
+│   │   └── Products/
+│   │       ├── Commands/
+│   │       │   └── CreateProductCommand.cs
+│   │       └── Queries/
+│   │           └── GetAllProductsQuery.cs
+│   └── ApplicationServiceRegistration.cs
+│
+├── Domain/                      # Entidades y lógica de negocio
+│   └── Entities/
+│       └── Product.cs
+│
+├── Infrastructure/              # Implementaciones técnicas
+│   ├── Persistence/
+│   │   ├── AppDbContext.cs
+│   │   └── ProductRepository.cs
+│   └── InfrastructureServiceRegistration.cs
+│
+└── CleanArchitecture.sln
